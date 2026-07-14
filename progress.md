@@ -1,18 +1,18 @@
-\# Project Progress
+\# Online Food Ordering System Progress
 
 
 
-\## EPIC 1 - Project Setup Completed
+✅ Issue #1 Project Setup Completed
 
+✅ Issue #2 Authentication and Security Layer Completed
 
+✅ Issue #3 Restaurant and Menu Management Completed
 
-\- Spring Boot project setup
+✅ Issue #4 Cart and Order Processing Completed
 
-\- React project setup
+✅ Issue #5 Notification and Admin Management Completed
 
-\- Database configuration
+✅ Issue #6 Documentation and Exception Handling Completed
 
-\- Port configuration
-
-\- GitHub repository and Kanban board setup
+✅ Issue #7 Final Submission Completed
 
